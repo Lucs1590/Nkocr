@@ -10,5 +10,5 @@ gdown==6.5.2
 pytest-socket==0.8.1
 imutils==0.5.4
 symspellpy==6.10.2
-commitizen==4.19.3
+commitizen==4.20.1
 pre-commit==4.6.2
