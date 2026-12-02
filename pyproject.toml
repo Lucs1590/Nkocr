@@ -71,7 +71,7 @@ py-modules = ["nkocr", "auxiliary", "ocr_product", "ocr_table"]
 "" = ["dictionary/dictionary.pkl"]
 
 [tool.setuptools.dynamic]
-version = { attr = "__version__.__version__" } # Ajuste se a variável no __version__.py tiver outro nome
+version = { attr = "__version__.__version__" }
 
 [tool.commitizen]
 name = "cz_conventional_commits"
