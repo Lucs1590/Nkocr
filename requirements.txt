@@ -4,7 +4,7 @@ requests==2.34.2
 wheel==0.48.*
 Pillow>=12.3.0
 numpy==2.2.6
-opencv-contrib-python==5.0.0.93
+opencv-contrib-python>=4.10.0,<5.0.0
 scikit-learn==1.7.2
 gdown==6.5.2
 pytest-socket==0.8.1
