@@ -60,7 +60,7 @@ setup(
         "requests>=2.31.0",
         "Pillow>=10.2.0",
         "numpy>=2.0.0,<3.0.0",
-        "opencv-contrib-python>=4.10.0,<5.0.0",
+        "opencv-contrib-python>=4.10.0,<6.0.0",
         "scikit-learn>=1.5.0",
         "gdown==7.0.0",
         "imutils==0.5.4",
