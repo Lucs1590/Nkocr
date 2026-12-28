@@ -70,7 +70,7 @@ setup(
         "dev": [
             "pytest>=7.0",
             "pytest-socket==0.8.1",
-            "commitizen==4.20.1",
+            "commitizen==4.21.0",
             "pre-commit==4.6.2",
         ]
     },
